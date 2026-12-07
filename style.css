@@ -691,6 +691,54 @@ VALUES ↓
     margin-top: 32px;
 }
 
+.value {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 32px;
+    margin-right: 32px;
+}
+
+.value__title {
+    display: flex;
+    align-items: center;
+}
+
+.value__img--wrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.value:nth-child(1) .value__img--wrapper {
+    background-color: #9ae6b4;
+}
+
+.value:nth-child(2) .value__img--wrapper {
+    background-color: #feb2b2;
+}
+
+.value__img {
+    width: 20px;
+    height: 20px;
+}
+
+.value__name {
+    margin-left: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #243e63;
+}
+
+.value__para {
+    margin-top: 16px;
+    line-height: 1.625;
+    color: #718096;
+}
+
 #values .btn {
     margin-top: 48px;
 }
@@ -1610,6 +1658,15 @@ MOBILE RESPONSIVENESS ↓
         margin-top: 40px;
     }
 
+    .step {
+        flex-direction: column;
+        align-items: center;
+    }
+    .step__description {
+        margin-top: 12px;
+        margin-left: 0;
+    }
+
     @media (max-width: 768px) {
         .section__para {
             font-size: 14px;
@@ -1811,15 +1868,6 @@ header .row {
     font-size: 35px;
   }
 
-#quality .section__para {
-    align-items: center;
-  }
-
-.steps__description {
-    padding: 30px 0;
-    padding-left: 20px;
-  }
-
 .values__description {
     width: 75%;
   }
@@ -1830,6 +1878,7 @@ header .row {
 
 .plans {
     flex-direction: column;
+    align-items: center;
   }
 
 .testimonials__description {
@@ -1847,6 +1896,29 @@ header .row {
 .start__buttons {
     display: table-column
   }
+
+  @media (max-width: 1024px) {
+    .values__list {
+        max-width: 320px;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .values__list {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .values__img--wrapper {
+        width: 100%;
+        max-width: 448px;
+    }
+    .value,
+    .value:nth-of-type(1) {
+        margin-right: 0;
+        align-items: center;
+    }
+}
 
 .footer__columns {
     justify-content: space-around
